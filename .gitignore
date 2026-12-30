@@ -1,0 +1,13 @@
+.vs/
+bin/
+obj/
+packages/
+TestResults/
+*.user
+*.suo
+*.cache
+*.pdb
+*.log
+.env
+.env.*
+*.pubxml.user
